@@ -1,0 +1,15 @@
+Disk Usage:
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  239G  207G   33G  87% /
+D:                    524G  144G  381G  28% /d
+E:                    245G   40G  205G  17% /e
+F:                     16G   15G  1.3G  92% /f
+G:                    144G   27G  117G  19% /g
+
+Memory Usage:
+
+System Uptime:
+
+Current Users:
+Logged at: Wed, Aug  6, 2025  8:22:27 PM
+----------------------------
